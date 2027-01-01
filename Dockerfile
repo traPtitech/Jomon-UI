@@ -6,7 +6,9 @@ WORKDIR /app
 COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
 COPY scripts/ ./scripts/
 
-RUN corepack enable pnpm && pnpm install --frozen-lockfile
+# Node.js 26 no longer bundles Corepack; install pnpm explicitly.
+RUN npm install --global --no-fund --no-audit pnpm@11.6.0
+RUN pnpm install --frozen-lockfile
 
 COPY . .
 RUN pnpm gen-api

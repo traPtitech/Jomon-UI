@@ -31,7 +31,7 @@
 
 ### Requirements
 
-- Node.js 24.11 or higher
+- Node.js 26.14.0
 - pnpm (via corepack)
 - JVM (Java 17+ recommended for OpenAPI Generator)
 
@@ -158,7 +158,7 @@ src/
 
 ### 必要条件
 
-- Node.js 24.11 以上
+- Node.js 26.14.0
 - pnpm (corepack経由)
 - JVM (OpenAPI Generator 利用のため Java 17 以上を推奨)
 

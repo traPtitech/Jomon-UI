@@ -15,7 +15,7 @@ RUN pnpm gen-api
 
 RUN NODE_ENV=production pnpm build
 
-FROM nginx:1.31-alpine@sha256:0563c36f94a6d3ec3584161b77859f740f7e20b4853f52c796a864ce6908e8ea
+FROM nginx:1.31-alpine@sha256:25a0ee122bb000ec1286aa01f6dd34c8e01fb1a2c730e723398c513093cdc2c8
 
 RUN addgroup -S appgroup && adduser -S appuser -G appgroup
 

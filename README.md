@@ -31,8 +31,8 @@
 
 ### Requirements
 
-- Node.js 24.11 or higher
-- pnpm (via corepack)
+- Node.js 26.14.0
+- pnpm 11.6.0 (install with `npm install --global pnpm@11.6.0`; Corepack is not bundled with Node.js 26)
 - JVM (Java 17+ recommended for OpenAPI Generator)
 
 We recommend locking Node.js versions via tools like [Volta](https://volta.sh/) or [fnm](https://github.com/Schniz/fnm) for consistent local environments.
@@ -42,7 +42,7 @@ We recommend locking Node.js versions via tools like [Volta](https://volta.sh/) 
 Install dependencies.
 
 ```sh
-corepack enable pnpm
+npm install --global pnpm@11.6.0
 pnpm install
 ```
 
@@ -158,8 +158,8 @@ src/
 
 ### 必要条件
 
-- Node.js 24.11 以上
-- pnpm (corepack経由)
+- Node.js 26.14.0
+- pnpm 11.6.0（`npm install --global pnpm@11.6.0` でインストール。Node.js 26 には Corepack が同梱されていません）
 - JVM (OpenAPI Generator 利用のため Java 17 以上を推奨)
 
 Node.js 環境は [Volta](https://volta.sh/) や [fnm](https://github.com/Schniz/fnm) などのバージョンマネージャで固定すると安定します。
@@ -169,7 +169,7 @@ Node.js 環境は [Volta](https://volta.sh/) や [fnm](https://github.com/Schniz
 依存パッケージをインストールします。
 
 ```sh
-corepack enable pnpm
+npm install --global pnpm@11.6.0
 pnpm install
 ```
 

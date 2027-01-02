@@ -74,7 +74,7 @@
     "typescript-eslint": "8.76.0",
     "vite": "8.3.8",
     "vue-axe": "3.1.2",
-    "vue-tsc": "3.3.14"
+    "vue-tsc": "3.4.4"
   },
   "msw": {
     "workerDirectory": "public"
